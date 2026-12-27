@@ -1,0 +1,38 @@
+.elementor-kit-5{--e-global-color-primary:#6EC1E4;--e-global-color-secondary:#54595F;--e-global-color-text:#7A7A7A;--e-global-color-accent:#61CE70;--e-global-color-0efb18a:#E74305;--e-global-color-677ed1d:#F0F0F0;--e-global-color-008958e:#B9B9B9;--e-global-color-f7e5bba:#0E0E0E;--e-global-typography-primary-font-family:"Roboto";--e-global-typography-primary-font-weight:600;--e-global-typography-secondary-font-family:"Roboto Slab";--e-global-typography-secondary-font-weight:400;--e-global-typography-text-font-family:"Roboto";--e-global-typography-text-font-weight:400;--e-global-typography-accent-font-family:"Roboto";--e-global-typography-accent-font-weight:500;--e-global-typography-f8d6f56-font-family:"Screener";--e-global-typography-f8d6f56-font-size:1.3rem;--e-global-typography-f8d6f56-font-weight:normal;--e-global-typography-d636bff-font-family:"Screener";--e-global-typography-d636bff-font-size:3.5rem;--e-global-typography-d636bff-font-weight:900;--e-global-typography-2272447-font-family:"Screener";--e-global-typography-2272447-font-size:1.6rem;--e-global-typography-2272447-font-weight:bold;--e-global-typography-6d59fc7-font-family:"Screener";--e-global-typography-6d59fc7-font-size:1rem;--e-global-typography-6d59fc7-font-weight:400;--e-global-typography-6d59fc7-line-height:20px;--e-global-typography-f61ca2d-font-family:"Screener";--e-global-typography-f61ca2d-font-size:2.5rem;--e-global-typography-f61ca2d-font-weight:900;background-color:var( --e-global-color-f7e5bba );--e-page-transition-entrance-animation:e-page-transition-fade-out;--e-page-transition-exit-animation:e-page-transition-fade-in;--e-page-transition-animation-duration:400ms;--e-preloader-delay:100ms;--e-preloader-color:var( --e-global-color-0efb18a );--e-preloader-size:100px;}.elementor-kit-5 e-page-transition{background-color:#111111;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1140px;}.e-con{--container-max-width:1140px;}.elementor-widget:not(:last-child){--kit-widget-spacing:20px;}.elementor-element{--widgets-spacing:20px 20px;--widgets-spacing-row:20px;--widgets-spacing-column:20px;}{}h1.entry-title{display:var(--page-title-display);}.site-header{padding-inline-end:0px;padding-inline-start:0px;}@media(max-width:1024px){.elementor-kit-5{--e-global-typography-d636bff-font-size:50px;--e-global-typography-f61ca2d-font-size:50px;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:1024px;}.e-con{--container-max-width:1024px;}}@media(max-width:767px){.elementor-kit-5{--e-global-typography-f8d6f56-font-size:18px;--e-global-typography-d636bff-font-size:40px;--e-global-typography-2272447-font-size:22px;--e-global-typography-6d59fc7-font-size:14px;--e-global-typography-f61ca2d-font-size:40px;}.elementor-section.elementor-section-boxed > .elementor-container{max-width:767px;}.e-con{--container-max-width:767px;}}/* Start custom CSS */body{
+    overflow-x: hidden !important;
+}
+
+/* width */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: rgb(30,30,30,1);
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: rgb(231,51, 5,1);
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(231,51, 5,1);
+}/* End custom CSS */
+/* Start Custom Fonts CSS */@font-face {
+	font-family: 'Screener';
+	font-style: normal;
+	font-weight: normal;
+	font-display: auto;
+	src: url('https://amirulzam94.github.io/wp-content/uploads/2024/05/Screener-W01-Regular.woff') format('woff');
+}
+@font-face {
+	font-family: 'Screener';
+	font-style: normal;
+	font-weight: bold;
+	font-display: auto;
+	src: url('https://amirulzam94.github.io/wp-content/uploads/2024/05/Screener-W01-Bold.woff') format('woff');
+}
+/* End Custom Fonts CSS */
