@@ -278,13 +278,13 @@
 	font-style: normal;
 	font-weight: normal;
 	font-display: auto;
-	src: url('https://amirulzam94.github.io/wp-content/uploads/2024/05/Screener-W01-Regular.woff') format('woff');
+	src: url('/wp-content/uploads/2024/05/Screener-W01-Regular.woff') format('woff');
 }
 @font-face {
 	font-family: 'Screener';
 	font-style: normal;
 	font-weight: bold;
 	font-display: auto;
-	src: url('https://amirulzam94.github.io/wp-content/uploads/2024/05/Screener-W01-Bold.woff') format('woff');
+	src: url('/wp-content/uploads/2024/05/Screener-W01-Bold.woff') format('woff');
 }
 /* End Custom Fonts CSS */
