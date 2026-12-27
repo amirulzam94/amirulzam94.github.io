@@ -1280,9 +1280,10 @@ if (target.closest(".hoverCursor")) {
 }
 
 	
+}
 function mouseleaveHandler() {
-  gsap.to(cursorSmall, { opacity: 0 });
-}}
+  gsap.to([cursorSmall,cursorBig].filter(Boolean), { opacity: 0 });
+}
 
 document.addEventListener("mousemove", mousemoveHandler);
 document.addEventListener("mouseleave", mouseleaveHandler);
